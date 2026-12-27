@@ -1,0 +1,1 @@
+A Python-based Banking Management System developed using Object-Oriented Programming (OOP). The application supports account creation, deposits, withdrawals, balance enquiries, and transaction history with JSON-based data persistence. Demonstrates encapsulation, inheritance, polymorphism, abstraction, and unit testing.
