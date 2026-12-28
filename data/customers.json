@@ -1,0 +1,20 @@
+[
+    {
+        "customer_id": "86F60F24",
+        "name": "Harshad",
+        "email": "test@example.com",
+        "phone": "9076466878"
+    },
+    {
+        "customer_id": "4E2E7692",
+        "name": "harshad",
+        "email": "harshad2@gmail.com",
+        "phone": "7888152053"
+    },
+    {
+        "customer_id": "025CAA57",
+        "name": "Harshad",
+        "email": "harshad@gmail.com",
+        "phone": "90838927"
+    }
+]

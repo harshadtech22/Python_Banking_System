@@ -1,0 +1,23 @@
+[
+    {
+        "account_type": "SavingsAccount",
+        "account_number": "4209170644",
+        "customer_id": "86F60F24",
+        "balance": "2500.00",
+        "minimum_balance": "500.00"
+    },
+    {
+        "account_type": "CurrentAccount",
+        "account_number": "2411814398",
+        "customer_id": "4E2E7692",
+        "balance": "6000.00",
+        "overdraft_limit": "100000.00"
+    },
+    {
+        "account_type": "SavingsAccount",
+        "account_number": "3183045857",
+        "customer_id": "025CAA57",
+        "balance": "8500.00",
+        "minimum_balance": "1000.00"
+    }
+]
